@@ -2,7 +2,11 @@
 
 # 👋 Hi, I'm Łukasz Kurenda
 
-### AI Engineer • Automation • IT Infrastructure • Cybersecurity
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=AI+Engineer;Automation+%26+Infrastructure;Cybersecurity+Enthusiast;Microsoft+365+%7C+Azure+%7C+Intune;Building+Intelligent+Solutions" alt="Typing SVG" />
+  </a>
+</p>
 
 Building intelligent solutions that combine **Artificial Intelligence**, **Enterprise IT**, **Automation**, and **Cybersecurity** to solve real-world challenges.
 
