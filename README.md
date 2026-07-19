@@ -125,11 +125,7 @@ I continuously explore emerging technologies and best practices to bridge the ga
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=lukasz-kurenda&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"/>
-
 <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=lukasz-kurenda&theme=github-dark&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lukasz-kurenda&layout=compact&theme=github_dark&hide_border=true"/>
 
 </div>
 
