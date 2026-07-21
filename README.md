@@ -124,7 +124,7 @@ I continuously explore emerging technologies and best practices to bridge the ga
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170" alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=lukasz-kurenda&show_icons=true&theme=github-dark&hide_border=true"/>
+  <img height="170" alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=lukasz-kurenda&show_icons=true&theme=github-dark&hide_border=true&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9"/>
 </div>
 
 ---
