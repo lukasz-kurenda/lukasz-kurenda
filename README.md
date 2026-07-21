@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=AI+Engineer;Automation+%26+Infrastructure;Cybersecurity+Enthusiast;Microsoft+365+%7C+Azure+%7C+Intune;Building+Intelligent+Solutions" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.vercel.app?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=AI+Engineer;Automation+%26+Infrastructure;Cybersecurity+Enthusiast;Microsoft+365+%7C+Azure+%7C+Intune;Building+Intelligent+Solutions" alt="Typing SVG" />
   </a>
 </p>
 
@@ -124,7 +124,7 @@ I continuously explore emerging technologies and best practices to bridge the ga
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170" width="auto" alt="GitHub Streak Stats" src="https://github-readme-streak-stats.herokuapp.com/?user=lukasz-kurenda&theme=github-dark&hide_border=true"/>
+  <img height="170" alt="GitHub Streak Stats" src="https://streak-stats.demolab.com/?user=lukasz-kurenda&theme=github-dark&hide_border=true"/>
 </div>
 
 ---
